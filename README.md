@@ -1,28 +1,42 @@
-![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Nunito&weight=700&size=26&pause=1000&width=435&lines=Hi%2C+I'm+Markus)](https://git.io/typing-svg)
-==============================================================================================================================
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+    <img src="assets/header.svg" width="100%" alt="Markus Draxler, Fullstack AI Engineer.">
+  </picture>
+</p>
 
-JavaScript Developer - IT Project Manager
-------------------------------------
+<p align="center">
+  <a href="https://mrkdrx.vercel.app/"><img src="assets/link-portfolio.svg" height="36" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/markus-draxler/"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="mailto:markusdrx@gmail.com"><img src="assets/link-email.svg" height="36" alt="Email markusdrx@gmail.com"></a>
+</p>
 
-Currently working at Blue Marketing as IT PM.
-
-* 🌍  I'm based in Marbella, Spain
-* 🖥️  See my portfolio at [mkdrx.vercel.app](https://mkdrx.vercel.app/)
-* ✉️  You can contact me at [markusdrx@gmail.com](mailto:markusdrx@gmail.com)
-* 🧠  Currently focusing on: JavaScript ecosystem and the React stack
+I build production web apps, APIs and reliable LLM workflows: RAG pipelines, multi-agent orchestration and automated evaluation harnesses.
 
 ### Skills
 
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://chakra-ui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/chakra-colored.svg" width="36" height="36" alt="Chakra UI" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored.svg" width="36" height="36" alt="MacOS" /></a>
+<p>
+  <img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/icons/react.svg" width="48" height="48" alt="React" title="React">
+  <img src="assets/icons/rag.svg" width="48" height="48" alt="RAG" title="RAG">
+  <img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <img src="assets/icons/claude.svg" width="48" height="48" alt="Claude" title="Claude">
+  <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/gemini.svg" width="48" height="48" alt="Gemini" title="Gemini">
+  <img src="assets/icons/vite.svg" width="48" height="48" alt="Vite" title="Vite">
+  <img src="assets/icons/chatgpt.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT">
+  <img src="assets/icons/sql.svg" width="48" height="48" alt="SQL" title="SQL">
+  <img src="assets/icons/html.svg" width="48" height="48" alt="HTML" title="HTML">
+  <img src="assets/icons/css.svg" width="48" height="48" alt="CSS" title="CSS">
+  <img src="assets/icons/pydantic.svg" width="48" height="48" alt="Pydantic" title="Pydantic">
+  <img src="assets/icons/node.svg" width="48" height="48" alt="Node" title="Node">
+  <img src="assets/icons/aws-bedrock.svg" width="48" height="48" alt="AWS Bedrock" title="AWS Bedrock">
+  <img src="assets/icons/firebase.svg" width="48" height="48" alt="Firebase" title="Firebase">
+  <img src="assets/icons/shopify.svg" width="48" height="48" alt="Shopify" title="Shopify">
+  <img src="assets/icons/vercel.svg" width="48" height="48" alt="Vercel" title="Vercel">
+  <img src="assets/icons/google-tag-manager.svg" width="48" height="48" alt="Google Tag Manager" title="Google Tag Manager">
+  <img src="assets/icons/ga4.svg" width="48" height="48" alt="GA4" title="GA4">
+  <img src="assets/icons/linux.svg" width="48" height="48" alt="Linux" title="Linux">
+  <img src="assets/icons/windows.svg" width="48" height="48" alt="Windows" title="Windows">
+  <img src="assets/icons/macos.svg" width="48" height="48" alt="macOS" title="macOS">
 </p>
-
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/mkdrx" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/markus-draxler" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
-
-### Badges
-
-<a href="https://github.com/mkdrx" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkdrx&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
